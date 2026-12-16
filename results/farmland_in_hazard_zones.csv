@@ -1,0 +1,278 @@
+gem_id,gem_name,district,farmland_ha,red_zone_ha,yellow_zone_ha,pct_farmland_in_hazard_zones
+70717,Matrei in Osttirol,Lienz,11243.1,82.4,239.0,2.86
+70514,Kundl,Kufstein,596.7,108.8,185.7,49.35
+70334,Neustift im Stubaital,Innsbruck - Land,10187.2,131.5,139.0,2.66
+70349,Schmirn,Innsbruck - Land,2628.6,201.6,68.3,10.27
+70416,St. Johann in Tirol,Kitzbühel,2566.4,12.0,254.2,10.37
+70909,Fügen,Schwaz,364.2,11.6,244.8,70.39
+70710,Innervillgraten,Lienz,4635.3,50.8,202.9,5.47
+70520,Radfeld,Kufstein,453.6,0.1,247.4,54.57
+70517,Münster,Kufstein,1188.1,147.4,99.8,20.8
+70410,Kirchdorf in Tirol,Kitzbühel,3589.7,4.3,234.2,6.64
+70930,Strass im Zillertal,Schwaz,259.1,104.1,122.6,87.47
+70718,Nikolsdorf,Lienz,959.1,13.5,196.9,21.94
+70925,Schlitters,Schwaz,363.3,64.1,142.5,56.86
+70931,Stumm,Schwaz,241.8,2.6,190.8,79.97
+70412,Kössen,Kitzbühel,2925.9,21.3,170.9,6.57
+70723,Prägraten am Großvenediger,Lienz,4549.9,123.2,64.9,4.13
+70326,Leutasch,Innsbruck - Land,3228.9,24.3,144.8,5.24
+70934,Tux,Schwaz,6451.0,93.8,72.4,2.58
+70409,Kirchberg in Tirol,Kitzbühel,5786.6,12.6,148.8,2.79
+70905,Buch in Tirol,Schwaz,260.2,63.0,84.9,56.82
+70208,Längenfeld,Imst,7915.5,42.7,104.8,1.86
+70608,Ischgl,Landeck,2482.9,107.9,37.5,5.86
+70926,Schwaz,Schwaz,1080.1,5.4,131.8,12.71
+70530,Wildschönau,Kufstein,5159.0,18.7,113.9,2.57
+70915,Hart im Zillertal,Schwaz,2076.2,19.5,112.9,6.38
+70609,Kappl,Landeck,2131.8,61.4,70.1,6.17
+70902,Aschau im Zillertal,Schwaz,781.6,6.3,124.2,16.7
+70813,Häselgehr,Reutte,602.4,40.5,85.1,20.84
+70362,Vals,Innsbruck - Land,2694.1,74.8,49.9,4.63
+70512,Kramsach,Kufstein,780.2,84.1,39.1,15.79
+70333,Navis,Innsbruck - Land,3828.8,24.6,97.3,3.18
+70707,Dölsach,Lienz,1025.4,0.7,119.7,11.75
+70927,Schwendau,Schwaz,846.5,4.0,114.8,14.03
+70511,Kirchbichl,Kufstein,590.0,15.9,101.4,19.88
+70222,Tarrenz,Imst,3467.3,13.6,102.1,3.34
+70617,Pfunds,Landeck,6062.4,21.7,91.7,1.87
+70419,Waidring,Kitzbühel,1121.1,14.0,99.3,10.11
+70801,Bach,Reutte,740.7,41.8,71.4,15.28
+70317,Gschnitz,Innsbruck - Land,1186.4,73.3,37.6,9.35
+70916,Hippach,Schwaz,2279.5,38.4,70.2,4.76
+70417,St. Ulrich am Pillersee,Kitzbühel,1068.4,4.6,102.5,10.02
+70831,Steeg,Reutte,1717.9,58.2,45.7,6.05
+70411,Kitzbühel,Kitzbühel,3307.8,8.7,93.0,3.07
+70313,Gries am Brenner,Innsbruck - Land,2973.4,15.3,82.6,3.29
+70401,Aurach bei Kitzbühel,Kitzbühel,3953.2,21.0,75.0,2.43
+70314,Gries im Sellrain,Innsbruck - Land,640.3,41.2,53.1,14.73
+70531,Wörgl,Kufstein,538.9,84.7,9.2,17.42
+70335,Oberhofen im Inntal,Innsbruck - Land,1394.6,0.1,92.9,6.67
+70912,Gerlos,Schwaz,6692.1,14.2,78.4,1.38
+70359,Trins,Innsbruck - Land,2164.6,17.1,74.8,4.24
+70322,Kolsass,Innsbruck - Land,179.7,0.1,85.9,47.86
+70724,St. Jakob in Defereggen,Lienz,8698.1,22.9,62.6,0.98
+70910,Fügenberg,Schwaz,3419.5,7.5,77.6,2.49
+70832,Tannheim,Reutte,2597.0,5.2,79.4,3.26
+70365,Volders,Innsbruck - Land,1726.0,2.4,79.7,4.76
+70223,Umhausen,Imst,8439.4,13.9,67.9,0.97
+70347,St. Sigmund im Sellrain,Innsbruck - Land,5167.4,42.6,37.6,1.55
+70804,Bichlbach,Reutte,1265.8,35.9,44.2,6.33
+70616,Pettneu am Arlberg,Landeck,778.2,34.4,43.6,10.03
+70220,Sölden,Imst,23319.5,40.2,37.0,0.33
+70904,Bruck am Ziller,Schwaz,251.1,8.8,67.8,30.5
+70406,Hopfgarten im Brixental,Kitzbühel,7226.8,18.3,58.1,1.06
+70526,Söll,Kufstein,1902.6,5.2,71.2,4.01
+70217,St. Leonhard im Pitztal,Imst,6816.9,26.4,49.7,1.12
+70522,Reith im Alpbachtal,Kufstein,1155.8,34.8,40.7,6.53
+70336,Obernberg am Brenner,Innsbruck - Land,2155.4,12.1,63.2,3.49
+70408,Jochberg,Kitzbühel,5404.9,13.7,60.9,1.38
+70358,Thaur,Innsbruck - Land,465.7,1.2,71.4,15.59
+70352,Sellrain,Innsbruck - Land,4565.8,5.4,65.7,1.56
+70402,Brixen im Thale,Kitzbühel,1675.5,6.2,63.6,4.16
+70413,Oberndorf in Tirol,Kitzbühel,822.5,1.4,67.4,8.36
+70505,Breitenbach am Inn,Kufstein,1398.5,2.5,65.6,4.87
+70203,Imst,Imst,4881.9,23.3,44.0,1.38
+70101,Innsbruck,Innsbruck - Stadt,2883.6,10.8,54.0,2.25
+70729,Strassen,Lienz,432.2,6.6,58.1,14.97
+70714,Lavant,Lienz,243.7,0.3,63.4,26.13
+70734,Virgen,Lienz,3952.3,24.5,38.5,1.59
+70502,Angath,Kufstein,145.5,9.1,52.9,42.57
+70809,Elmen,Reutte,453.8,3.4,57.5,13.42
+70918,Kaltenbach,Schwaz,319.9,6.1,54.6,18.97
+70529,Walchsee,Kufstein,1663.2,7.7,52.3,3.61
+70418,Schwendt,Kitzbühel,1310.1,46.5,13.4,4.57
+70712,Kals am Großglockner,Lienz,4761.0,14.7,44.7,1.25
+70370,Matrei am Brenner,Innsbruck - Land,2841.7,8.1,50.5,2.06
+70310,Fulpmes,Innsbruck - Land,526.2,18.1,40.3,11.11
+70836,Weißenbach am Lech,Reutte,1806.7,55.5,2.7,3.22
+70361,Unterperfuss,Innsbruck - Land,80.0,5.0,51.3,70.25
+70501,Alpbach,Kufstein,3895.0,20.4,35.7,1.44
+70828,Reutte,Reutte,894.9,9.1,46.6,6.22
+70940,Zell am Ziller,Schwaz,141.5,5.0,48.8,38.05
+70932,Stummerberg,Schwaz,3697.9,4.0,49.5,1.45
+70706,Außervillgraten,Lienz,4047.2,10.9,42.4,1.32
+70407,Itter,Kitzbühel,458.4,4.3,48.7,11.55
+70938,Weerberg,Schwaz,4102.8,2.8,50.2,1.29
+70922,Ramsau im Zillertal,Schwaz,406.7,3.7,46.8,12.41
+70901,Achenkirch,Schwaz,5321.6,12.1,35.7,0.9
+70204,Imsterberg,Imst,564.9,0.3,47.2,8.41
+70342,Polling in Tirol,Innsbruck - Land,160.5,2.3,43.3,28.45
+70212,Nassereith,Imst,3736.1,3.7,41.8,1.22
+70357,Telfs,Innsbruck - Land,2152.3,3.9,41.6,2.12
+70908,Finkenberg,Schwaz,6436.0,13.7,31.8,0.71
+70936,Vomp,Schwaz,3978.6,3.2,40.8,1.1
+70733,Untertilliach,Lienz,943.3,18.9,24.8,4.64
+70219,Silz,Imst,3841.5,9.7,33.4,1.12
+70360,Tulfes,Innsbruck - Land,2109.1,2.7,40.2,2.04
+70713,Kartitsch,Lienz,1538.8,4.1,38.6,2.77
+70808,Elbigenalp,Reutte,735.9,7.1,35.5,5.78
+70933,Terfens,Schwaz,379.0,18.2,24.2,11.2
+70732,Tristach,Lienz,506.2,9.6,32.7,8.35
+70318,Hatting,Innsbruck - Land,166.3,4.0,37.5,24.97
+70304,Axams,Innsbruck - Land,1061.8,9.1,32.1,3.88
+70921,Pill,Schwaz,1389.8,5.3,35.3,2.93
+70221,Stams,Imst,2020.9,7.3,32.8,1.98
+70353,Sistrans,Innsbruck - Land,224.7,4.1,35.6,17.68
+70920,Mayrhofen,Schwaz,3516.3,4.8,34.8,1.13
+70528,Angerberg,Kufstein,1016.5,3.7,35.8,3.88
+70705,Assling,Lienz,3799.1,4.8,34.5,1.03
+70606,Galtür,Landeck,2647.5,22.3,16.9,1.48
+70339,Pettnau,Innsbruck - Land,191.5,0.7,38.1,20.25
+70814,Heiterwang,Reutte,1280.7,8.3,30.2,3.0
+70735,Heinfels,Lienz,480.5,0.8,37.6,7.98
+70833,Vils,Reutte,945.9,7.1,31.3,4.06
+70935,Uderns,Schwaz,170.2,1.0,37.2,22.42
+70414,Reith bei Kitzbühel,Kitzbühel,695.6,1.1,36.5,5.41
+70928,Stans,Schwaz,414.8,14.9,21.7,8.82
+70709,Hopfgarten in Defereggen,Lienz,3086.9,13.7,22.1,1.16
+70404,Going am Wilden Kaiser,Kitzbühel,692.5,4.1,30.7,5.02
+70621,St. Anton am Arlberg,Landeck,5570.2,12.9,20.7,0.6
+70903,Brandberg,Schwaz,2704.6,15.5,18.1,1.24
+70369,Zirl,Innsbruck - Land,3312.1,8.9,24.5,1.01
+70806,Ehenbichl,Reutte,180.8,10.5,22.6,18.3
+70941,Zellberg,Schwaz,568.8,2.0,31.1,5.83
+70367,Wattens,Innsbruck - Land,281.1,0.4,30.8,11.11
+70320,Kematen in Tirol,Innsbruck - Land,328.5,0.1,30.2,9.24
+70819,Kaisers,Reutte,1610.9,13.7,16.6,1.88
+70345,Rinn,Innsbruck - Land,768.3,1.4,28.8,3.93
+70816,Höfen,Reutte,248.8,3.6,25.2,11.59
+70503,Bad Häring,Kufstein,255.8,0.7,27.8,11.16
+70715,Leisach,Lienz,563.3,0.0,28.4,5.05
+70721,Obertilliach,Lienz,2697.6,2.5,25.4,1.03
+70907,Eben am Achensee,Schwaz,7598.2,5.2,22.7,0.37
+70917,Jenbach,Schwaz,271.4,3.0,24.5,10.15
+70355,Steinach am Brenner,Innsbruck - Land,1100.1,3.5,23.9,2.5
+70224,Wenns,Imst,1223.2,3.2,23.6,2.19
+70319,Inzing,Innsbruck - Land,1114.2,0.3,26.2,2.37
+70305,Baumkirchen,Innsbruck - Land,117.6,2.4,23.7,22.18
+70824,Nesselwängle,Reutte,660.7,4.8,20.6,3.84
+70405,Hochfilzen,Kitzbühel,743.7,3.7,21.7,3.41
+70610,Kaunerberg,Landeck,889.4,4.6,20.7,2.84
+70307,Ellbögen,Innsbruck - Land,2463.0,0.8,24.2,1.01
+70829,Schattwald,Reutte,662.5,2.0,23.0,3.76
+70209,Mieming,Imst,2723.6,13.4,11.2,0.9
+70311,Gnadenwald,Innsbruck - Land,645.4,2.2,22.0,3.76
+70415,St. Jakob in Haus,Kitzbühel,311.6,2.6,21.5,7.73
+70622,Schönwies,Landeck,639.4,4.8,19.3,3.77
+70605,Flirsch,Landeck,687.2,5.7,18.3,3.48
+70924,Rohrberg,Schwaz,424.1,2.7,21.2,5.62
+70725,St. Johann im Walde,Lienz,1258.5,2.3,21.3,1.88
+70623,See,Landeck,2034.4,6.9,15.9,1.12
+70510,Erl,Kufstein,1300.7,0.8,21.9,1.74
+70604,Fließ,Landeck,1700.2,1.0,21.7,1.33
+70929,Steinberg am Rofan,Schwaz,1431.1,2.9,19.7,1.58
+70937,Weer,Schwaz,237.9,0.6,21.0,9.1
+70420,Westendorf,Kitzbühel,5419.9,3.5,18.0,0.4
+70719,Nußdorf-Debant,Lienz,3688.6,3.8,17.6,0.58
+70527,Thiersee,Kufstein,4503.9,3.1,18.1,0.47
+70727,Schlaiten,Lienz,1689.9,1.6,19.5,1.25
+70817,Holzgau,Reutte,758.4,1.2,19.6,2.75
+70218,Sautens,Imst,290.4,1.8,18.9,7.12
+70302,Aldrans,Innsbruck - Land,201.4,3.9,16.2,10.01
+70624,Serfaus,Landeck,3283.1,3.2,16.7,0.61
+70348,Scharnitz,Innsbruck - Land,3413.9,2.5,17.3,0.58
+70524,Scheffau am Wilden Kaiser,Kufstein,1078.8,3.0,16.7,1.82
+70619,Prutz,Landeck,158.3,3.2,15.9,12.07
+70323,Kolsassberg,Innsbruck - Land,2354.2,1.3,17.5,0.8
+70611,Kaunertal,Landeck,3438.5,3.2,15.4,0.54
+70720,Oberlienz,Lienz,1217.5,0.6,17.9,1.52
+70331,Mutters,Innsbruck - Land,933.5,1.4,16.8,1.95
+70834,Vorderhornbach,Reutte,81.0,10.6,7.0,21.68
+70366,Wattenberg,Innsbruck - Land,4570.5,1.8,14.9,0.36
+70627,Strengen,Landeck,637.9,2.3,14.0,2.55
+70356,Telfes im Stubai,Innsbruck - Land,964.7,3.8,12.4,1.68
+70202,Haiming,Imst,1056.8,4.9,10.8,1.48
+70306,Birgitz,Innsbruck - Land,322.0,2.9,12.8,4.87
+70337,Oberperfuss,Innsbruck - Land,642.6,1.9,13.4,2.39
+70515,Langkampfen,Kufstein,835.0,0.0,15.3,1.84
+70308,Flaurling,Innsbruck - Land,1511.0,1.2,13.8,0.99
+70630,Zams,Landeck,1726.7,5.4,9.3,0.85
+70525,Schwoich,Kufstein,622.4,0.5,14.1,2.34
+70825,Pfafflar,Reutte,319.9,5.5,8.7,4.45
+70309,Fritzens,Innsbruck - Land,171.4,0.8,13.2,8.16
+70704,Anras,Lienz,2512.6,0.9,13.0,0.55
+70403,Fieberbrunn,Kitzbühel,4082.2,0.7,13.2,0.34
+70215,Rietz,Imst,555.4,0.8,12.4,2.38
+70702,Ainet,Lienz,2370.3,0.5,12.7,0.56
+70728,Sillian,Lienz,1391.8,0.8,12.3,0.94
+70325,Lans,Innsbruck - Land,97.3,4.7,8.3,13.39
+70508,Ebbs,Kufstein,1158.9,0.8,11.6,1.07
+70811,Grän,Reutte,658.7,0.1,12.1,1.85
+70913,Gerlosberg,Schwaz,877.9,2.5,9.4,1.35
+70822,Musau,Reutte,422.9,2.1,9.7,2.79
+70216,Roppen,Imst,1746.4,7.7,3.9,0.67
+70823,Namlos,Reutte,151.3,7.7,3.2,7.17
+70827,Pinswang,Reutte,175.8,9.5,1.2,6.09
+70205,Jerzens,Imst,1183.2,1.9,8.6,0.89
+70214,Oetz,Imst,745.9,2.0,7.9,1.33
+70354,Hall in Tirol,Innsbruck - Land,109.6,0.1,9.8,9.04
+70716,Lienz,Lienz,381.3,0.2,9.7,2.58
+70914,Hainzenberg,Schwaz,926.2,0.8,8.9,1.04
+70301,Absam,Innsbruck - Land,920.6,0.4,9.2,1.03
+70303,Ampass,Innsbruck - Land,205.5,2.3,6.6,4.31
+70805,Breitenwang,Reutte,111.7,1.2,7.4,7.68
+70346,Rum,Innsbruck - Land,158.6,0.3,7.6,4.97
+70350,Schönberg im Stubaital,Innsbruck - Land,133.4,0.2,7.6,5.88
+70837,Zöblen,Reutte,405.7,0.1,7.6,1.89
+70939,Wiesing,Schwaz,181.4,2.2,5.3,4.12
+70923,Ried im Zillertal,Schwaz,354.9,0.0,7.3,2.06
+70343,Ranggen,Innsbruck - Land,139.9,1.3,5.8,5.12
+70328,Mieders,Innsbruck - Land,1145.3,1.0,6.0,0.61
+70210,Mils bei Imst,Imst,47.9,0.1,6.7,14.05
+70628,Tobadill,Landeck,339.9,1.9,4.6,1.92
+70708,Gaimberg,Lienz,316.1,0.3,6.2,2.04
+70731,Thurn,Lienz,706.1,0.4,6.1,0.92
+70629,Tösens,Landeck,726.4,3.3,2.8,0.83
+70312,Götzens,Innsbruck - Land,625.9,0.2,5.7,0.95
+70506,Brixlegg,Kufstein,346.2,1.1,4.8,1.71
+70620,Ried im Oberinntal,Landeck,863.3,2.2,3.6,0.68
+70513,Kufstein,Kufstein,299.3,0.0,5.5,1.83
+70911,Gallzein,Schwaz,430.6,0.4,5.1,1.28
+70802,Berwang,Reutte,584.1,1.4,4.0,0.92
+70815,Hinterhornbach,Reutte,281.4,2.5,2.7,1.87
+70351,Seefeld in Tirol,Innsbruck - Land,488.5,0.5,4.6,1.06
+70201,Arzl im Pitztal,Imst,1386.4,0.9,4.0,0.35
+70504,Brandenberg,Kufstein,3550.5,0.2,4.6,0.14
+70315,Grinzens,Innsbruck - Land,2099.2,0.1,4.5,0.22
+70830,Stanzach,Reutte,182.9,0.0,4.5,2.44
+70612,Kauns,Landeck,156.2,0.1,3.8,2.49
+70364,Völs,Innsbruck - Land,85.0,0.1,3.7,4.49
+70340,Pfaffenhofen,Innsbruck - Land,481.5,0.4,3.4,0.78
+70614,Landeck,Landeck,193.9,0.2,3.5,1.91
+70602,Fendels,Landeck,558.4,1.7,1.7,0.6
+70701,Abfaltersbach,Lienz,343.6,0.4,3.0,1.0
+70807,Ehrwald,Reutte,1410.9,0.1,3.3,0.25
+70835,Wängle,Reutte,277.6,0.1,3.3,1.21
+70613,Ladis,Landeck,204.8,1.1,2.2,1.62
+70213,Obsteig,Imst,1637.9,0.0,3.2,0.19
+70368,Wildermieming,Innsbruck - Land,1326.2,0.0,3.2,0.24
+70711,Iselsberg-Stronach,Lienz,846.1,0.3,2.9,0.37
+70826,Pflach,Reutte,236.7,1.9,1.2,1.33
+70523,Rettenschöss,Kufstein,981.4,0.6,2.4,0.31
+70812,Gramais,Reutte,334.2,1.8,1.2,0.92
+70601,Faggen,Landeck,54.4,0.1,2.7,5.18
+70516,Mariastein,Kufstein,35.0,0.0,2.7,7.69
+70618,Pians,Landeck,54.4,0.6,2.0,4.79
+70332,Natters,Innsbruck - Land,202.6,0.3,2.2,1.23
+70344,Reith bei Seefeld,Innsbruck - Land,848.4,0.5,1.3,0.21
+70626,Stanz bei Landeck,Landeck,51.0,0.0,1.8,3.71
+70338,Patsch,Innsbruck - Land,456.8,0.1,1.6,0.36
+70207,Karrösten,Imst,326.5,0.8,0.8,0.49
+70803,Biberwier,Reutte,564.6,0.0,1.6,0.28
+70820,Lechaschau,Reutte,130.1,0.3,1.2,1.13
+70810,Forchach,Reutte,105.3,0.0,1.4,1.33
+70329,Mils,Innsbruck - Land,182.6,0.1,1.2,0.66
+70518,Niederndorf,Kufstein,299.2,0.1,1.2,0.42
+70519,Niederndorferberg,Kufstein,694.6,0.4,0.8,0.17
+70206,Karres,Imst,114.4,0.2,0.6,0.72
+70211,Mötz,Imst,275.4,0.0,0.6,0.21
+70603,Fiss,Landeck,1920.5,0.0,0.2,0.01
+70625,Spiss,Landeck,1523.9,0.1,0.1,0.01
+70818,Jungholz,Reutte,278.1,0.0,0.1,0.04
+70509,Ellmau,Kufstein,1492.0,0.0,0.0,0.0
+70521,Rattenberg,Kufstein,0.0,0.0,0.0,
+70607,Grins,Landeck,459.8,0.0,0.0,0.0
+70615,Nauders,Landeck,4162.9,0.0,0.0,0.0
+70703,Amlach,Lienz,262.2,0.0,0.0,0.0
+70726,St. Veit in Defereggen,Lienz,1861.6,0.0,0.0,0.0
+70821,Lermoos,Reutte,639.0,0.0,0.0,0.0

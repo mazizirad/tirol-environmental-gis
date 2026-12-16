@@ -1,0 +1,35 @@
+# ISO 19115 core / INSPIRE metadata elements
+fileIdentifier: tirol-portfolio/invekos_feldstuecke_2025
+title: INVEKOS Feldstücke Österreich 2025-2
+alternateTitle: IACS field parcels Austria 2025 (second release)
+abstract: >
+  Agricultural field parcels (Feldstücke) declared in the Integrated
+  Administration and Control System (INVEKOS/IACS) in Austria, with the main
+  land use type (e.g. Grünland, Ackerland, Almen). Used here as the
+  farmland layer for Tirol.
+topicCategory: farming
+inspireTheme: Land use (LU)
+keywords: [INVEKOS, IACS, Feldstücke, Landwirtschaft, farmland, Austria]
+pointOfContact:
+  organisationName: Agrarmarkt Austria (AMA)
+  role: publisher
+distribution:
+  format: GeoPackage (zipped)
+  onlineResource: https://inspire.lfrz.gv.at/009501/ds/inspire_feldstuecke_2025-2_polygon.gpkg.zip
+  catalogueRecord: https://www.data.gv.at (search "INVEKOS Feldstücke Österreich 2025-2")
+referenceSystemInfo: EPSG:31287 (MGI / Austria Lambert)
+spatialRepresentationType: vector
+geographicExtent: Austria (subset used: Tirol)
+temporalExtent: 2025
+dateOfLastRevision: 2026-01-14   # catalogue "modified" date
+useConstraints: Creative Commons Attribution 4.0 (CC BY 4.0)
+attribution: "Datenquelle: AMA – INVEKOS Feldstücke 2025, CC BY 4.0"
+accessConstraints: none (direct download, no registration)
+lineage: >
+  Read for the Tirol bounding box only, 1 invalid geometry repaired
+  (make_valid), split at municipality borders. See src/prepare.py.
+fieldsUsed:
+  FS_KENNUNG: parcel_id
+  FNAR_CODE: use_code
+  FNAR_BEZEICHNUNG: use_type
+  FS_FLAECHE_HA: parcel_ha (declared area)

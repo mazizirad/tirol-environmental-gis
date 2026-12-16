@@ -1,0 +1,33 @@
+fileIdentifier: tirol-portfolio/tirol_hazard_farmland
+title: Farmland in natural hazard zones, Tirol (portfolio project)
+abstract: >
+  Derived GeoPackage: hectares of INVEKOS farmland inside red and yellow
+  hazard zones (WLV torrent/avalanche, BWV flood) per Tirol municipality.
+  Where red and yellow zones overlap, the area counts as red.
+purpose: Portfolio project to demonstrate GIS workflows; not a commissioned project.
+topicCategory: [farming, geoscientificInformation]
+pointOfContact:
+  individualName: Mina Azizi Rad
+  role: author
+referenceSystemInfo: EPSG:31287 (MGI / Austria Lambert)
+spatialRepresentationType: vector
+geographicExtent: Tirol
+layers:
+  municipalities: 277 municipalities
+  farmland: INVEKOS parcels split at municipality borders
+  hazard_zones: red/yellow zones per municipality, source and process
+  hazard_summary: red and yellow zones per municipality, all processes merged
+  municipality_exposure: result of sql/farmland_in_hazard_zones.sql
+useConstraints: CC BY 4.0, with attribution of all source datasets
+sources:
+  - invekos_feldstuecke_2025.yaml
+  - wlv_gefahrenzonen.yaml
+  - tiris_gefahrenzonen_bwv.yaml
+  - tiris_gemeindegrenzen.yaml
+lineage: >
+  src/download.py -> src/prepare.py (CRS harmonisation, geometry repair,
+  clipping, overlay) -> sql/farmland_in_hazard_zones.sql via src/analyse.py.
+dataQuality: >
+  Hazard zone plans do not cover every area of Tirol; farmland outside
+  mapped plans is counted as "not in a zone", which is not the same as
+  "safe". Zone extents are as published and not checked in the field.

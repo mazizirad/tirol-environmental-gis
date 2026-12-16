@@ -1,0 +1,174 @@
+"""Check, clean and harmonise the raw datasets into one GeoPackage.
+
+Input : data/raw/ (from src/download.py)
+Output: data/processed/tirol_hazard_farmland.gpkg with layers
+    municipalities   Tirol municipalities (tiris)
+    farmland         INVEKOS field parcels, split at municipality borders
+    hazard_zones     red and yellow hazard zones (WLV torrent/avalanche + BWV flood),
+                     one row per municipality, source process and zone colour
+    hazard_summary   red and yellow zones per municipality, all processes merged;
+                     where red and yellow overlap, red wins
+and a data check report in docs/data_checks.md.
+
+All layers are stored in EPSG:31287 (MGI / Austria Lambert), the national
+projected CRS, so the Tirol data (EPSG:31254) and the federal data line up and
+areas are in square metres.
+
+Usage:
+    python src/prepare.py
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import geopandas as gpd
+import pandas as pd
+import pyogrio
+from shapely import make_valid
+
+ROOT = Path(__file__).resolve().parents[1]
+RAW = ROOT / "data" / "raw"
+OUT = ROOT / "data" / "processed" / "tirol_hazard_farmland.gpkg"
+REPORT = ROOT / "docs" / "data_checks.md"
+
+TARGET_CRS = "EPSG:31287"
+
+INVEKOS_GPKG = RAW / "invekos_feldstuecke_2025" / "INSPIRE_FELDSTUECKE_2025-2_POLYGON.gpkg"
+WLV_GPKG = RAW / "wlv_gefahrenzonen" / "WLV_GZP_GPKG.gpkg"
+# WLV layers with the combined ("Summenzone") red and yellow zones
+WLV_LAYERS = {"WLV_GZP_SZ_WB": "torrent", "WLV_GZP_SZ_LA": "avalanche"}
+
+checks: list[dict] = []
+
+
+def check(name: str, gdf: gpd.GeoDataFrame, note: str = "") -> None:
+    """Record basic quality figures for a layer before cleaning."""
+    checks.append(
+        {
+            "layer": name,
+            "features": len(gdf),
+            "crs": gdf.crs.to_string() if gdf.crs else "missing",
+            "invalid_geometries": int((~gdf.is_valid).sum()),
+            "empty_geometries": int(gdf.geometry.is_empty.sum()),
+            "note": note,
+        }
+    )
+
+
+def clean(gdf: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
+    """Reproject, repair invalid geometries and keep polygon parts only."""
+    gdf = gdf.to_crs(TARGET_CRS)
+    gdf["geometry"] = make_valid(gdf.geometry.values)
+    # make_valid can return GeometryCollections; keep their polygon parts.
+    gdf = gdf.explode(index_parts=False)
+    gdf = gdf[gdf.geom_type.isin(["Polygon", "MultiPolygon"])]
+    return gdf[~gdf.geometry.is_empty]
+
+
+def load_municipalities() -> gpd.GeoDataFrame:
+    gem = gpd.read_file(RAW / "tiris_gemeindegrenzen.geojson")
+    check("tiris_gemeindegrenzen", gem)
+    gem = clean(gem)
+    gem = gem.rename(columns={"GEMOESTAT": "gem_id", "GEMNAME": "gem_name",
+                              "BEZNAME": "district"})
+    gem = gem.dissolve(by=["gem_id", "gem_name", "district"], as_index=False)
+    gem["area_ha"] = gem.area / 10_000
+    return gem[["gem_id", "gem_name", "district", "area_ha", "geometry"]]
+
+
+def load_farmland(tirol: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
+    # Read only the Tirol extent from the 4 GB Austria-wide file (uses the GPKG spatial index).
+    bbox = tuple(tirol.total_bounds)
+    fs = pyogrio.read_dataframe(
+        INVEKOS_GPKG,
+        bbox=bbox,
+        columns=["FS_KENNUNG", "FNAR_CODE", "FNAR_BEZEICHNUNG", "FS_FLAECHE_HA"],
+    )
+    check("invekos_feldstuecke_2025 (Tirol extent)", fs)
+    fs = clean(fs)
+    fs = fs.rename(columns={"FS_KENNUNG": "parcel_id", "FNAR_CODE": "use_code",
+                            "FNAR_BEZEICHNUNG": "use_type", "FS_FLAECHE_HA": "parcel_ha"})
+    fs["use_type"] = fs["use_type"].str.title()
+    return fs
+
+
+def load_hazard_zones() -> gpd.GeoDataFrame:
+    parts = []
+    for layer, process in WLV_LAYERS.items():
+        g = pyogrio.read_dataframe(WLV_GPKG, layer=layer,
+                                   columns=["Objektart", "Name des Gefahrenzonenplans", "Status"])
+        check(f"wlv_gefahrenzonen/{layer}", g, "Austria-wide; clipped to Tirol below")
+        g["zone"] = g["Objektart"].str.extract(r"(Rote|Gelbe)", expand=False).map(
+            {"Rote": "red", "Gelbe": "yellow"})
+        g["source"], g["process"] = "WLV", process
+        g = g.rename(columns={"Name des Gefahrenzonenplans": "plan_name", "Status": "status"})
+        parts.append(g)
+
+    bwv = gpd.read_file(RAW / "tiris_gefahrenzonen_bwv.geojson")
+    check("tiris_gefahrenzonen_bwv", bwv)
+    bwv["zone"] = bwv["L_KATEGO"].map({1: "red", 2: "yellow"})
+    bwv["source"], bwv["process"], bwv["status"] = "BWV", "flood", "approved"
+    bwv = bwv.rename(columns={"NAME_GZP": "plan_name"})
+    parts.append(bwv)
+
+    cols = ["source", "process", "zone", "plan_name", "status", "geometry"]
+    hz = pd.concat([clean(p)[cols] for p in parts], ignore_index=True)
+    return gpd.GeoDataFrame(hz, crs=TARGET_CRS).dropna(subset=["zone"])
+
+
+def write_report() -> None:
+    lines = [
+        "# Data checks",
+        "",
+        "Generated by `src/prepare.py`. Figures describe the raw data before cleaning.",
+        "Invalid geometries are repaired with `shapely.make_valid`; all layers are",
+        f"reprojected to {TARGET_CRS}.",
+        "",
+        pd.DataFrame(checks).to_markdown(index=False),
+        "",
+    ]
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    REPORT.write_text("\n".join(lines), encoding="utf-8")
+
+
+def main() -> None:
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    gem = load_municipalities()
+    tirol = gem.dissolve()[["geometry"]]
+
+    print("farmland ...")
+    fs = load_farmland(tirol)
+    # Split parcels at municipality borders and drop those outside Tirol.
+    fs = gpd.overlay(fs, gem[["gem_id", "geometry"]], how="intersection", keep_geom_type=True)
+    fs["area_m2"] = fs.area
+
+    print("hazard zones ...")
+    hz = load_hazard_zones()
+    hz = gpd.clip(hz, tirol)
+    # One (multi)polygon per municipality, source, process and zone colour.
+    hz = gpd.overlay(hz, gem[["gem_id", "geometry"]], how="intersection", keep_geom_type=True)
+    hz = hz.dissolve(by=["gem_id", "source", "process", "zone"], as_index=False)
+    hz = hz[["gem_id", "source", "process", "zone", "geometry"]]
+
+    # Merged view: red zones of any process; yellow only where not already red.
+    red = hz[hz.zone == "red"].dissolve(by="gem_id", as_index=False)[["gem_id", "geometry"]]
+    yellow = hz[hz.zone == "yellow"].dissolve(by="gem_id", as_index=False)[["gem_id", "geometry"]]
+    yellow = yellow.merge(red, on="gem_id", how="left", suffixes=("", "_red"))
+    has_red = yellow["geometry_red"].notna()
+    yellow.loc[has_red, "geometry"] = yellow.loc[has_red, "geometry"].difference(
+        gpd.GeoSeries(yellow.loc[has_red, "geometry_red"], crs=TARGET_CRS))
+    yellow = gpd.GeoDataFrame(yellow.drop(columns="geometry_red"), crs=TARGET_CRS)
+    red["zone"], yellow["zone"] = "red", "yellow"
+    summary = gpd.GeoDataFrame(pd.concat([red, yellow], ignore_index=True), crs=TARGET_CRS)
+    summary = summary[~summary.geometry.is_empty]
+
+    for name, layer in [("municipalities", gem), ("farmland", fs),
+                        ("hazard_zones", hz), ("hazard_summary", summary)]:
+        layer.to_file(OUT, layer=name, driver="GPKG")
+        print(f"wrote {name}: {len(layer)} features")
+    write_report()
+
+
+if __name__ == "__main__":
+    main()

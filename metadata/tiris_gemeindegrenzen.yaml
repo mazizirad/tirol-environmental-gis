@@ -1,0 +1,21 @@
+fileIdentifier: tirol-portfolio/tiris_gemeindegrenzen
+title: Gemeindegrenzen Tirol
+alternateTitle: Municipality boundaries of Tirol
+abstract: Boundaries of the 277 municipalities of Tirol with Statistik Austria municipality codes.
+topicCategory: boundaries
+inspireTheme: Administrative units (AU)
+keywords: [Gemeindegrenzen, municipalities, Tirol, tiris]
+pointOfContact:
+  organisationName: Amt der Tiroler Landesregierung (tiris)
+  role: publisher
+distribution:
+  format: ArcGIS FeatureServer (downloaded as GeoJSON)
+  onlineResource: https://services3.arcgis.com/hG7UfxX49PQ8XkXh/arcgis/rest/services/Gemeindegrenzen/FeatureServer/0
+referenceSystemInfo: EPSG:31254 (MGI / Austria GK West)
+spatialRepresentationType: vector
+geographicExtent: Tirol
+temporalExtent: "STAND 2023-04-01"
+useConstraints: Land Tirol open data terms, CC BY 4.0 (https://www.tirol.gv.at/data/nutzungsbedingungen)
+attribution: "Datenquelle: Land Tirol – data.tirol.gv.at, CC BY 4.0"
+accessConstraints: none (direct download, no registration)
+lineage: GEMOESTAT -> gem_id, GEMNAME -> gem_name; reprojected to EPSG:31287.

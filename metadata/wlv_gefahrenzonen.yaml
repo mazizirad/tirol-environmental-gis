@@ -1,0 +1,30 @@
+fileIdentifier: tirol-portfolio/wlv_gefahrenzonen
+title: WLV Gefahrenzonenplan
+alternateTitle: Hazard zone plans of the Austrian Service for Torrent and Avalanche Control
+abstract: >
+  Red and yellow hazard zones for torrents (Wildbach) and avalanches (Lawine)
+  from the approved hazard zone plans of the Wildbach- und Lawinenverbauung.
+  The "Summenzone" layers (WLV_GZP_SZ_WB, WLV_GZP_SZ_LA) combine all
+  processes of a plan into one red and one yellow zone.
+topicCategory: geoscientificInformation
+inspireTheme: Natural risk zones (NZ)
+keywords: [Gefahrenzonenplan, Wildbach, Lawine, natural hazards, Austria]
+pointOfContact:
+  organisationName: Wildbach- und Lawinenverbauung (WLV), Bundesministerium (BMLUK)
+  role: publisher
+distribution:
+  format: GeoPackage (zipped)
+  onlineResource: https://inspire.lfrz.gv.at/000901/ds/WLV_GZP_GPKG.zip
+  catalogueRecord: https://www.data.gv.at (search "WLV Gefahrenzonenplan")
+referenceSystemInfo: EPSG:31287 (MGI / Austria Lambert)
+spatialRepresentationType: vector
+geographicExtent: Austria (subset used: Tirol)
+dateOfLastRevision: 2026-08-27   # catalogue "modified" date
+useConstraints: INSPIRE "no conditions apply"; source credited anyway
+attribution: "Datenquelle: WLV / BMLUK – Gefahrenzonenpläne"
+accessConstraints: none (direct download, no registration)
+lineage: >
+  Layers WLV_GZP_SZ_WB and WLV_GZP_SZ_LA; zone colour taken from "Objektart"
+  (Rote/Gelbe Zone), clipped to Tirol, dissolved per municipality.
+  Only the red and yellow zones are used; reserved and hint areas
+  (VHB, RRB, BVB, BHB layers) are not.
